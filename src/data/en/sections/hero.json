@@ -1,0 +1,23 @@
+{
+  "title": "You can begin with a conversation",
+  "titleAccent": "conversation",
+  "description": "We support adults, couples and young people in Toruń and online.",
+  "primaryCta": {
+    "label": "Book a consultation",
+    "href": "/contact/"
+  },
+  "secondaryCta": {
+    "label": "Discover the practice",
+    "href": "/about/"
+  },
+  "rating": {
+    "score": "Tuesday, 5 pm",
+    "label": "Next free appointment"
+  },
+  "image": {
+    "alt": "Two armchairs in a bright psychotherapy room",
+    "placeholder": "Photo slot, 16:9. A calm therapy room with two armchairs and a window.",
+    "src": "/images/demo/hero-room.webp"
+  },
+  "imageNote": "Online or in person"
+}

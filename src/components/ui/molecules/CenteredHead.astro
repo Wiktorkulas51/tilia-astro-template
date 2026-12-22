@@ -1,0 +1,27 @@
+---
+// Why: Tilia sections speak to one person, so each opens with a short centred sentence over the text column
+// instead of a left heading with a paragraph beside it.
+import Heading from '@components/ui/atoms/Heading.astro';
+import Text from '@components/ui/atoms/Text.astro';
+
+interface Props {
+  title: string;
+  description?: string;
+  id?: string;
+  tone?: 'light' | 'dark';
+}
+
+const { title, description, id, tone = 'light' } = Astro.props;
+---
+
+<div class="mx-auto mb-[clamp(2.25rem,1.75rem+2vw,3.5rem)] flex max-w-[var(--tilia-column,40rem)] flex-col items-center gap-4 text-center">
+  <Heading level={2} variant="section-title" id={id} class:list={['tilia-head__title text-balance', tone === 'dark' && 'text-on-primary']}>{title}</Heading>
+  {description && (
+    <Text variant="lead" class:list={['text-pretty', tone === 'dark' ? 'tilia-head__lead--dark' : 'text-on-surface-variant']}>{description}</Text>
+  )}
+</div>
+
+<style is:global>
+  .tilia-head__title { font-weight: 300; letter-spacing: -0.015em; line-height: 1.1; }
+  .tilia-head__lead--dark { color: color-mix(in oklab, var(--color-on-primary) 76%, transparent); }
+</style>

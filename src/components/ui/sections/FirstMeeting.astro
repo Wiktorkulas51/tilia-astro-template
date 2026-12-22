@@ -1,0 +1,30 @@
+---
+// Why: the first visit is the biggest fear, so it is told as one calm, continuous description of what happens,
+// with the rooms shown around it, instead of numbered steps.
+import CenteredHead from '@components/ui/molecules/CenteredHead.astro';
+import ImageSlot from '@components/ui/atoms/ImageSlot.astro';
+import Container from '@components/ui/layout/Container.astro';
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+const { home } = getContent(getLocale(Astro));
+const f = home.firstMeeting;
+const [lead, ...rest] = f.paragraphs;
+const [wide, left, right] = f.images;
+---
+
+<section class="ui-section" aria-labelledby="first-meeting-title">
+  <Container>
+    <CenteredHead title={f.title} id="first-meeting-title" />
+    <div class="mx-auto flex max-w-[var(--tilia-column,40rem)] flex-col gap-5 text-[1.1875rem] leading-relaxed text-on-surface">
+      <p class="m-0 text-pretty">{lead}</p>
+    </div>
+    <div class="mx-auto my-[clamp(2.5rem,2rem+2vw,4rem)] grid max-w-[68rem] gap-4 sm:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
+      <ImageSlot class="aspect-[4/3] rounded-[1.75rem] sm:row-span-2 sm:aspect-auto sm:min-h-[26rem] lg:-ml-[clamp(0rem,-6rem+8vw,4rem)]" {...wide} />
+      <ImageSlot class="aspect-[4/3] rounded-[1.75rem] lg:-mr-[clamp(0rem,-6rem+8vw,4rem)]" {...left} />
+      <ImageSlot class="aspect-[4/3] rounded-[1.75rem] lg:-mr-[clamp(0rem,-6rem+8vw,4rem)]" {...right} />
+    </div>
+    <div class="mx-auto flex max-w-[var(--tilia-column,40rem)] flex-col gap-5 text-[1.1875rem] leading-relaxed text-on-surface">
+      {rest.map((paragraph) => <p class="m-0 text-pretty">{paragraph}</p>)}
+    </div>
+  </Container>
+</section>

@@ -1,0 +1,33 @@
+{
+  "seo": {
+    "title": "Couples therapy in Toruń and online, 75 minute sessions",
+    "description": "Couples psychotherapy in Toruń and online. Sessions focus on what happens between you, not on who is to blame. Book a first consultation in Toruń or online."
+  },
+  "label": "Couples therapy",
+  "heroImage": {
+    "src": "/images/demo/couples-room.webp",
+    "alt": "A room with three armchairs for couples sessions",
+    "note": "280 zł / 75 min"
+  },
+  "tagline": "Couples therapy",
+  "title": "Couples therapy",
+  "lead": "Find space to talk about your relationship and what you both need. We start with a first consultation and agree on next steps.",
+  "sections": [
+    {
+      "heading": "Who it is for",
+      "body": "For couples who want to understand what is happening between them and find a way to talk."
+    },
+    {
+      "heading": "How we work",
+      "body": "We agree on goals together and set a pace that works for both of you."
+    },
+    {
+      "heading": "Time and price",
+      "body": "A session lasts 75 minutes and costs 280 zł. Together we agree how long the therapy lasts."
+    }
+  ],
+  "cta": {
+    "label": "Contact us",
+    "href": "/contact/"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "fullName": "Tilia Psychotherapy Practice",
+  "name": "Tilia",
+  "branding": {
+    "icon": "leaf",
+    "font": "Manrope",
+    "tagline": "Space for conversation and change.",
+    "logoImage": "/assets/brand/logo.svg",
+    "favicon": "/favicon.svg",
+    "logoSuffix": "Logo"
+  },
+  "tagline": "Space for conversation and change.",
+  "email": "kontakt@tilia-torun.pl",
+  "phone": "+48 56 621 48 37",
+  "address": "ul. Szeroka 18",
+  "zipCode": "87-100",
+  "city": "Toruń",
+  "hours": "Monday to Friday, 9:00 to 20:00",
+  "socials": {
+    "instagram": "https://instagram.com/",
+    "linkedin": "https://linkedin.com/"
+  }
+}

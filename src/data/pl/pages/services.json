@@ -1,0 +1,36 @@
+{
+  "seo": {
+    "title": "Usługi",
+    "description": "Spotykamy się indywidualnie, z parami i młodzieżą, w gabinecie oraz online."
+  },
+  "label": "Usługi",
+  "heroImage": {
+    "src": "/images/demo/couples-room.webp",
+    "alt": "Gabinet z trzema fotelami do spotkań par"
+  },
+  "tagline": "Usługi",
+  "title": "Wybierz formę wsparcia",
+  "lead": "Spotykamy się indywidualnie, z parami i młodzieżą, w gabinecie oraz online.",
+  "sections": [
+    {
+      "heading": "Terapia indywidualna",
+      "body": "Rozmowa o trudnościach, emocjach i zmianie."
+    },
+    {
+      "heading": "Terapia par",
+      "body": "Przestrzeń do lepszego rozumienia relacji."
+    },
+    {
+      "heading": "Młodzież i rodzice",
+      "body": "Wsparcie nastolatków oraz konsultacje dla rodziców."
+    },
+    {
+      "heading": "Online",
+      "body": "Spotkanie z terapeutą bez dojazdu do gabinetu."
+    }
+  ],
+  "cta": {
+    "label": "Skontaktuj się",
+    "href": "/contact/"
+  }
+}

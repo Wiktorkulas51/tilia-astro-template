@@ -1,0 +1,6 @@
+/* Tilia pairs Spectral (headings) with Source Sans 3 (body), both installed locally. */
+@import "@fontsource/spectral/300.css";
+@import "@fontsource/spectral/400.css";
+@import "@fontsource/spectral/300-italic.css";
+@import "@fontsource/spectral/400-italic.css";
+@import "@fontsource-variable/source-sans-3";

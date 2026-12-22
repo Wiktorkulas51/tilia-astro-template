@@ -1,0 +1,31 @@
+{
+  "seo": {
+    "title": "Contact Tilia to book a first consultation in Toruń",
+    "description": "Call or write to ask about appointments in person or online. Tell us how and when you prefer to meet, and we will arrange a suitable consultation."
+  },
+  "label": "Contact",
+  "heroImage": {
+    "src": "/images/demo/window-leaves.webp",
+    "alt": "Entrance to the practice in a Toruń townhouse"
+  },
+  "contactCard": {
+    "title": "Talk to us directly",
+    "phone": "Phone",
+    "email": "Email",
+    "hours": "Opening hours",
+    "address": "Address"
+  },
+  "tagline": "Contact",
+  "title": "Let’s arrange a first conversation",
+  "lead": "Call or write to ask about appointments in person and online.",
+  "sections": [
+    {
+      "heading": "What to include",
+      "body": "Tell us how and when you prefer to meet. You do not need to describe your situation in detail."
+    },
+    {
+      "heading": "What happens next",
+      "body": "We will contact you to arrange a suitable consultation."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "seo": {
+    "title": "Kontakt",
+    "description": "Zadzwoń lub napisz, aby zapytać o dostępność spotkań w gabinecie i online."
+  },
+  "label": "Kontakt",
+  "heroImage": {
+    "src": "/images/demo/window-leaves.webp",
+    "alt": "Wejście do gabinetu w toruńskiej kamienicy"
+  },
+  "contactCard": {
+    "title": "Porozmawiaj z nami",
+    "phone": "Telefon",
+    "email": "E-mail",
+    "hours": "Godziny otwarcia",
+    "address": "Adres"
+  },
+  "tagline": "Kontakt",
+  "title": "Porozmawiajmy o pierwszym spotkaniu",
+  "lead": "Zadzwoń lub napisz, aby zapytać o dostępność spotkań w gabinecie i online.",
+  "sections": [
+    {
+      "heading": "Co warto napisać",
+      "body": "Podaj preferowaną formę kontaktu i porę spotkania. Nie musisz opisywać szczegółów swojej sytuacji."
+    },
+    {
+      "heading": "Co dalej",
+      "body": "Skontaktujemy się, aby ustalić dogodny termin konsultacji."
+    }
+  ]
+}

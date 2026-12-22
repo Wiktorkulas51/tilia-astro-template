@@ -1,0 +1,33 @@
+{
+  "seo": {
+    "title": "Terapia par",
+    "description": "Psychoterapia par w Toruniu i online. Rozmawiamy o tym, co dzieje się między wami, bez szukania winnych."
+  },
+  "label": "Terapia par",
+  "heroImage": {
+    "src": "/images/demo/couples-room.webp",
+    "alt": "Gabinet z trzema fotelami do spotkań par",
+    "note": "280 zł / 75 min"
+  },
+  "tagline": "Terapia par",
+  "title": "Terapia par",
+  "lead": "Miejsce na rozmowę o relacji i o tym, czego oboje potrzebujecie.",
+  "sections": [
+    {
+      "heading": "Dla kogo",
+      "body": "Dla par, które chcą zrozumieć, co się między nimi dzieje, i znaleźć sposób na rozmowę."
+    },
+    {
+      "heading": "Jak pracujemy",
+      "body": "Cele ustalamy we troje, a tempo dopasowujemy do was obojga. Nie szukamy winnych."
+    },
+    {
+      "heading": "Czas i cena",
+      "body": "Sesja trwa 75 minut i kosztuje 280 zł. O długości terapii rozmawiamy wspólnie."
+    }
+  ],
+  "cta": {
+    "label": "Skontaktuj się",
+    "href": "/contact/"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "title": "The first meeting is a conversation",
+  "description": "You do not need to prepare or know where to start.",
+  "steps": [
+    {
+      "title": "Contact",
+      "description": "We arrange a suitable time and format."
+    },
+    {
+      "title": "Consultation",
+      "description": "We talk about what brings you here."
+    },
+    {
+      "title": "Next steps",
+      "description": "Together we discuss the way forward."
+    }
+  ]
+}

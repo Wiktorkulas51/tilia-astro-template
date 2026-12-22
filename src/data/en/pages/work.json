@@ -1,0 +1,44 @@
+{
+  "seo": {
+    "title": "Our space: the Tilia practice in the Old Town of Toruń",
+    "description": "Take a look at the Tilia practice in a quiet Toruń tenement: a waiting room separate from the therapy rooms and a room for couples sessions."
+  },
+  "label": "Our space",
+  "heroImage": {
+    "src": "/images/demo/tea.webp",
+    "alt": "The waiting room of the practice with armchairs and a window"
+  },
+  "tagline": "Our space",
+  "title": "A calm space for conversation",
+  "lead": "Our practice in Toruń has a waiting room separate from the therapy rooms, and a room for couples. We also meet online.",
+  "sections": [
+    {
+      "heading": "Waiting room",
+      "body": "A bright room with armchairs and a window. It is separate from the therapy rooms, so the space stays quiet.",
+      "image": {
+        "src": "/images/demo/waiting-room.webp",
+        "alt": "A bright waiting room with armchairs and a window"
+      }
+    },
+    {
+      "heading": "Couples room",
+      "body": "A room with three armchairs for couples sessions.",
+      "image": {
+        "src": "/images/demo/couples-room.webp",
+        "alt": "A room with three armchairs for couples sessions"
+      }
+    },
+    {
+      "heading": "Online sessions",
+      "body": "If you prefer online, a quiet place and headphones are enough.",
+      "image": {
+        "src": "/images/demo/online-desk.webp",
+        "alt": "A laptop and a mug on a desk for online sessions"
+      }
+    }
+  ],
+  "cta": {
+    "label": "Contact us",
+    "href": "/contact/"
+  }
+}

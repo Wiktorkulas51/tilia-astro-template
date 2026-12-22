@@ -1,0 +1,33 @@
+{
+  "seo": {
+    "title": "Wsparcie młodzieży",
+    "description": "Psychoterapia nastolatków i konsultacje dla rodziców w Toruniu i online. Na pierwszą konsultację przychodzi też rodzic lub opiekun."
+  },
+  "label": "Wsparcie młodzieży",
+  "heroImage": {
+    "src": "/images/demo/window-leaves.webp",
+    "alt": "Okno gabinetu z liśćmi lipy",
+    "note": "220 zł / 50 min"
+  },
+  "tagline": "Wsparcie młodzieży",
+  "title": "Wsparcie młodzieży",
+  "lead": "Wspieramy nastolatków i doradzamy rodzicom, w gabinecie lub online.",
+  "sections": [
+    {
+      "heading": "Dla kogo",
+      "body": "Dla nastolatków, którym jest trudno, i dla rodziców, którzy chcą wiedzieć, jak pomóc."
+    },
+    {
+      "heading": "Jak pracujemy",
+      "body": "Z nastolatkiem rozmawiamy osobno, a z rodzicami ustalamy, jak wspierać go w domu."
+    },
+    {
+      "heading": "Czas i cena",
+      "body": "Sesja trwa 50 minut i kosztuje 220 zł. Rodzice mają osobne konsultacje."
+    }
+  ],
+  "cta": {
+    "label": "Skontaktuj się",
+    "href": "/contact/"
+  }
+}

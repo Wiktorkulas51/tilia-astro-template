@@ -1,0 +1,36 @@
+{
+  "seo": {
+    "title": "Psychotherapy services for adults, couples and teenagers",
+    "description": "Individual therapy, couples sessions and support for young people and parents, in our Toruń practice or online. Choose the format that suits you."
+  },
+  "label": "Services",
+  "heroImage": {
+    "src": "/images/demo/couples-room.webp",
+    "alt": "Therapy room in the practice with armchairs by a window"
+  },
+  "tagline": "Services",
+  "title": "Choose the support you need",
+  "lead": "We meet individuals, couples and young people in person and online.",
+  "sections": [
+    {
+      "heading": "Individual therapy",
+      "body": "Talk about difficulties, emotions and change."
+    },
+    {
+      "heading": "Couples therapy",
+      "body": "Space to understand your relationship."
+    },
+    {
+      "heading": "Young people and parents",
+      "body": "Support for teenagers and consultations for parents."
+    },
+    {
+      "heading": "Online",
+      "body": "Meet a therapist without travelling to the practice."
+    }
+  ],
+  "cta": {
+    "label": "Contact us",
+    "href": "/contact/"
+  }
+}

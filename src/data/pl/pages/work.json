@@ -1,0 +1,44 @@
+{
+  "seo": {
+    "title": "Nasza przestrzeń: gabinet Tilia na Starym Mieście w Toruniu",
+    "description": "Zobacz gabinet Tilia w spokojnej kamienicy w Toruniu: poczekalnię oddzieloną od gabinetów i pokój na sesje dla par."
+  },
+  "label": "Przestrzeń",
+  "heroImage": {
+    "src": "/images/demo/tea.webp",
+    "alt": "Poczekalnia gabinetu z fotelami i oknem"
+  },
+  "tagline": "Przestrzeń",
+  "title": "Spokojna przestrzeń do rozmowy",
+  "lead": "Poczekalnia oddzielona od gabinetów, osobny pokój dla par i spokojne miejsce do rozmów online.",
+  "sections": [
+    {
+      "heading": "Poczekalnia",
+      "body": "Jasna poczekalnia z fotelami i oknem. Jest oddzielona od gabinetów terapii, dzięki czemu przestrzeń pozostaje cicha.",
+      "image": {
+        "src": "/images/demo/waiting-room.webp",
+        "alt": "Jasna poczekalnia z fotelami i oknem"
+      }
+    },
+    {
+      "heading": "Pokój dla par",
+      "body": "Pokój z trzema fotelami na sesje dla par.",
+      "image": {
+        "src": "/images/demo/couples-room.webp",
+        "alt": "Gabinet z trzema fotelami do spotkań par"
+      }
+    },
+    {
+      "heading": "Sesje online",
+      "body": "Jeśli wolisz kontakt online, wystarczy spokojne miejsce i słuchawki.",
+      "image": {
+        "src": "/images/demo/online-desk.webp",
+        "alt": "Laptop i kubek na biurku do sesji online"
+      }
+    }
+  ],
+  "cta": {
+    "label": "Skontaktuj się",
+    "href": "/contact/"
+  }
+}

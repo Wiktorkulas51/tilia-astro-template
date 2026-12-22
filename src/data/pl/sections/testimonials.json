@@ -1,0 +1,24 @@
+{
+  "title": "Jak pracujemy",
+  "rating": {
+    "score": "50 min",
+    "label": "trwa sesja indywidualna"
+  },
+  "items": [
+    {
+      "quote": "Słuchamy bez oceniania. To Ty decydujesz, o czym chcesz rozmawiać i ile chcesz powiedzieć.",
+      "author": "Tilia",
+      "role": "Uważność"
+    },
+    {
+      "quote": "Tempo i częstotliwość spotkań ustalamy razem i wracamy do nich zawsze, gdy tego potrzebujesz.",
+      "author": "Tilia",
+      "role": "Twoje tempo"
+    },
+    {
+      "quote": "Każda terapeutka i każdy terapeuta pracuje pod regularną superwizją i zgodnie z kodeksem etyki swojego towarzystwa.",
+      "author": "Tilia",
+      "role": "Superwizja"
+    }
+  ]
+}

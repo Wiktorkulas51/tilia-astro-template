@@ -1,0 +1,155 @@
+---
+// Why: people looking for therapy for the first time do not know whom to ask for. Three gentle questions
+// point to one person with their approach, price and next free slot; a crisis answer shows helplines instead.
+import CenteredHead from '@components/ui/molecules/CenteredHead.astro';
+import Button from '@components/ui/atoms/Button.astro';
+import ImageSlot from '@components/ui/atoms/ImageSlot.astro';
+import Container from '@components/ui/layout/Container.astro';
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+const { home } = getContent(getLocale(Astro));
+const m = home.matcher;
+const people = home.therapists.people;
+const defaults: Record<string, string> = { topic: 'anxiety', form: 'office', time: 'afternoon' };
+---
+
+<section class="ui-section matcher" id="start" aria-labelledby="start-title">
+  <Container>
+    <div class="matcher__plane mx-auto max-w-[72rem] rounded-[1.75rem] bg-brand-accent px-[clamp(1.25rem,0.5rem+3vw,4rem)] py-[clamp(2.5rem,1.5rem+3vw,4.5rem)]" data-matcher>
+      <CenteredHead title={m.title} description={m.description} id="start-title" />
+
+      <div class="grid gap-8 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-12">
+        <form class="flex flex-col gap-7" data-matcher-form>
+          {m.questions.map((question) => (
+            <fieldset class="m-0 flex flex-col gap-3 border-0 p-0">
+              <legend class="mb-3 p-0 font-heading text-[1.375rem] leading-tight text-on-surface">{question.label}</legend>
+              <div class="flex flex-wrap gap-2">
+                {question.options.map((option) => (
+                  <label class:list={['matcher__option cursor-pointer rounded-[0.875rem] border px-4 py-2.5 text-[0.9375rem] font-semibold', option.id === 'crisis' && 'matcher__option--crisis']}>
+                    <input class="sr-only" type="radio" name={question.id} value={option.id} checked={defaults[question.id] === option.id} />
+                    {option.label}
+                  </label>
+                ))}
+              </div>
+            </fieldset>
+          ))}
+        </form>
+
+        <div class="flex flex-col" aria-live="polite">
+          {people.map((person) => (
+            <article
+              class="matcher__result flex h-full flex-col gap-5 rounded-[1.25rem] bg-brand-cream p-[clamp(1.25rem,1rem+1vw,2rem)]"
+              data-person={person.id}
+              data-topics={person.topics.join(' ')}
+              data-forms={person.forms.join(' ')}
+              data-times={person.times.join(' ')}
+              hidden={person.id !== 'anna'}
+            >
+              <p class="m-0 text-[0.9375rem] text-on-surface-variant">{m.resultLabel}</p>
+              <div class="grid grid-cols-[6.5rem_1fr] items-center gap-5 sm:grid-cols-[8rem_1fr]">
+                <ImageSlot class="aspect-[4/5] rounded-[1rem]" {...person.image} />
+                <div class="flex flex-col gap-1">
+                  <h3 class="m-0 font-heading text-[1.75rem] leading-tight font-normal text-on-surface">{person.name}</h3>
+                  <p class="m-0 text-on-surface-variant">{person.role}</p>
+                  <p class="m-0 text-[0.9375rem] text-on-surface-variant">{home.therapists.approachLabel}: {person.approach}</p>
+                </div>
+              </div>
+              <dl class="m-0 grid grid-cols-2 gap-4 border-t border-outline-variant pt-5">
+                <div class="flex flex-col gap-1">
+                  <dt class="text-sm text-on-surface-variant">{m.nextSlotLabel}</dt>
+                  <dd class="m-0 font-heading text-[1.375rem] leading-tight text-on-surface">{person.nextSlot}</dd>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <dt class="text-sm text-on-surface-variant">{m.priceLabel}</dt>
+                  <dd class="m-0 font-heading text-[1.375rem] leading-tight text-on-surface">{person.price}</dd>
+                </div>
+              </dl>
+              <div class="mt-auto flex flex-col gap-4">
+                <Button href={m.cta.href} variant="primary" size="lg" class="w-full sm:w-fit">{m.cta.label}</Button>
+                <p class="m-0 text-sm text-on-surface-variant">{m.note}</p>
+              </div>
+            </article>
+          ))}
+
+          <article class="matcher__crisis flex h-full flex-col gap-5 rounded-[1.25rem] bg-primary p-[clamp(1.25rem,1rem+1vw,2rem)] text-on-primary" data-crisis hidden>
+            <h3 class="m-0 font-heading text-[1.75rem] leading-tight font-normal text-balance">{m.crisis.title}</h3>
+            <p class="matcher__crisis-lead m-0">{m.crisis.description}</p>
+            <ul class="m-0 grid list-none gap-2 p-0">
+              {m.crisis.lines.map((line) => (
+                <li>
+                  <a class="matcher__line flex items-baseline justify-between gap-4 rounded-[0.875rem] px-4 py-3 text-on-primary no-underline" href={`tel:${line.number.replace(/\s+/g, '')}`}>
+                    <span class="shrink-0 font-heading text-[1.5rem] leading-none whitespace-nowrap tabular-nums">{line.number}</span>
+                    <span class="matcher__crisis-lead text-right text-[0.9375rem]">{line.label}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </article>
+        </div>
+      </div>
+    </div>
+  </Container>
+</section>
+
+<style is:global>
+  .matcher__option {
+    border-color: color-mix(in oklab, var(--color-on-surface) 18%, transparent);
+    background: color-mix(in oklab, var(--color-brand-cream) 55%, transparent);
+    color: var(--color-on-surface);
+    transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+  }
+  .matcher__option:hover { background: var(--color-brand-cream); border-color: color-mix(in oklab, var(--color-on-surface) 35%, transparent); }
+  .matcher__option:has(input:checked) {
+    background: var(--color-primary);
+    border-color: var(--color-primary);
+    color: var(--color-on-primary);
+  }
+  .matcher__option:has(input:focus-visible) { outline: 2px solid var(--color-primary); outline-offset: 2px; }
+  .matcher__crisis-lead { color: color-mix(in oklab, var(--color-on-primary) 78%, transparent); }
+  .matcher__line {
+    background: color-mix(in oklab, var(--color-on-primary) 8%, transparent);
+    transition: background-color 0.3s ease;
+  }
+  .matcher__line:hover, .matcher__line:focus-visible { background: color-mix(in oklab, var(--color-on-primary) 16%, transparent); }
+  [data-matcher][data-crisis-mode] fieldset:not(:first-of-type) { opacity: 0.45; }
+</style>
+
+<script>
+  const initMatcher = () => {
+    document.querySelectorAll<HTMLElement>('[data-matcher]').forEach((root) => {
+      if (root.dataset.ready === 'true') return;
+      root.dataset.ready = 'true';
+      const form = root.querySelector<HTMLFormElement>('[data-matcher-form]');
+      const results = Array.from(root.querySelectorAll<HTMLElement>('[data-person]'));
+      const crisis = root.querySelector<HTMLElement>('[data-crisis]');
+      if (!form || !crisis || results.length === 0) return;
+
+      const value = (name: string) => form.querySelector<HTMLInputElement>(`input[name="${name}"]:checked`)?.value ?? '';
+      const has = (element: HTMLElement, key: string, item: string) => (element.dataset[key] ?? '').split(' ').includes(item);
+
+      const render = () => {
+        const topic = value('topic');
+        const formChoice = value('form');
+        const time = value('time');
+        const isCrisis = topic === 'crisis';
+        crisis.hidden = !isCrisis;
+        root.toggleAttribute('data-crisis-mode', isCrisis);
+        if (isCrisis) {
+          results.forEach((item) => (item.hidden = true));
+          return;
+        }
+        // Topic matters most, then the form (a couple needs a couples therapist), then the time of day.
+        const score = (item: HTMLElement) =>
+          (has(item, 'topics', topic) ? 4 : 0) + (has(item, 'forms', formChoice) ? (formChoice === 'couple' ? 6 : 2) : 0) + (has(item, 'times', time) ? 1 : 0);
+        const best = results.reduce((top, item) => (score(item) > score(top) ? item : top), results[0]);
+        results.forEach((item) => (item.hidden = item !== best));
+      };
+
+      form.addEventListener('change', render);
+      render();
+    });
+  };
+
+  initMatcher();
+  document.addEventListener('astro:page-load', initMatcher);
+</script>

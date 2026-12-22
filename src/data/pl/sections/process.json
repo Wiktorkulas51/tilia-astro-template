@@ -1,0 +1,18 @@
+{
+  "title": "Pierwsze spotkanie to rozmowa, nie egzamin",
+  "description": "Nie musisz się przygotowywać ani wiedzieć, od czego zacząć.",
+  "steps": [
+    {
+      "title": "Kontakt",
+      "description": "Ustalamy dogodną formę i termin spotkania."
+    },
+    {
+      "title": "Konsultacja",
+      "description": "Rozmawiamy o tym, co Cię sprowadza."
+    },
+    {
+      "title": "Dalsza droga",
+      "description": "Wspólnie ustalamy możliwe kolejne kroki."
+    }
+  ]
+}

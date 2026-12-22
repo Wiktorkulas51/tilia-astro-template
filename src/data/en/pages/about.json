@@ -1,0 +1,33 @@
+{
+  "seo": {
+    "title": "About Tilia: a therapy practice in Toruń and online",
+    "description": "Tilia is a team of therapists in Toruń and online, working with adults, couples and young people. We listen, set goals together and respect your pace."
+  },
+  "label": "About",
+  "heroImage": {
+    "src": "/images/demo/hero-room.webp",
+    "alt": "Therapist preparing the room before a session",
+    "note": "12 years in business"
+  },
+  "tagline": "About us",
+  "title": "A place to talk at your own pace",
+  "lead": "We meet clients in our practice in Toruń and online, at a pace that suits you.",
+  "sections": [
+    {
+      "heading": "Who we are",
+      "body": "A team of therapists working with adults, couples and young people."
+    },
+    {
+      "heading": "How we work",
+      "body": "We listen without judgement, set goals together and attend regular supervision."
+    },
+    {
+      "heading": "Confidentiality",
+      "body": "What you share stays confidential. We create a safe space and respect your pace."
+    }
+  ],
+  "cta": {
+    "label": "Contact us",
+    "href": "/contact/"
+  }
+}

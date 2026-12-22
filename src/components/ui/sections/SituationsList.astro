@@ -1,0 +1,56 @@
+---
+// Why: visitors often doubt whether their problem is "serious enough", so situations are written in their
+// own words; recognising a sentence leads straight to the matching service.
+import CenteredHead from '@components/ui/molecules/CenteredHead.astro';
+import ImageSlot from '@components/ui/atoms/ImageSlot.astro';
+import Container from '@components/ui/layout/Container.astro';
+import { formatInternalLink } from '@utils/url';
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+const { home } = getContent(getLocale(Astro));
+const s = home.situations;
+const quoteMarks = getLocale(Astro) === 'pl' ? ['„', '”'] : ['“', '”'];
+---
+
+<section class="ui-section" aria-labelledby="situations-title">
+  <Container>
+    <CenteredHead title={s.title} description={s.description} id="situations-title" />
+    <div class="mx-auto grid max-w-[64rem] items-start gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-16">
+      <ImageSlot class="aspect-[4/3] rounded-[1.75rem] lg:sticky lg:top-28 lg:-ml-[clamp(0rem,-6rem+8vw,4rem)] lg:aspect-[4/5]" {...s.image} />
+      <ul class="m-0 flex list-none flex-col p-0">
+        {s.items.map((item) => (
+          <li>
+            <a class="situation group flex flex-col gap-2 rounded-[1.25rem] px-5 py-5 no-underline sm:px-6" href={formatInternalLink(item.href)}>
+              <span class="font-heading text-[clamp(1.375rem,1.15rem+0.8vw,1.75rem)] leading-snug font-light text-on-surface italic">{quoteMarks[0]}{item.quote}{quoteMarks[1]}</span>
+              <span class="situation__service flex items-center gap-2 text-[0.9375rem] font-semibold text-on-surface-variant">
+                {item.service}
+                <span class="situation__arrow grid size-7 place-items-center rounded-full border border-outline-variant" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" class="size-3.5"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                </span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </Container>
+</section>
+
+<style is:global>
+  .situation { transition: background-color 0.35s ease; }
+  .situation__service { transition: color 0.3s ease; }
+  .situation__arrow { transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease; }
+  .situation:hover, .situation:focus-visible { background: color-mix(in oklab, var(--color-brand-accent) 55%, transparent); }
+  .situation:hover .situation__service, .situation:focus-visible .situation__service { color: var(--color-on-surface); }
+  .situation:hover .situation__arrow, .situation:focus-visible .situation__arrow {
+    background: var(--color-primary);
+    border-color: var(--color-primary);
+    color: var(--color-on-primary);
+    transform: translateX(3px);
+  }
+  .situation:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) {
+    .situation__arrow { transition: none; }
+    .situation:hover .situation__arrow { transform: none; }
+  }
+</style>

@@ -1,0 +1,38 @@
+---
+// Why: cost is a quiet but real barrier, so prices sit in a plain table on the one night-ink plane of the page,
+// with payment and cancellation rules said up front.
+import CenteredHead from '@components/ui/molecules/CenteredHead.astro';
+import Container from '@components/ui/layout/Container.astro';
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+const { home } = getContent(getLocale(Astro));
+const p = home.prices;
+---
+
+<section class="ui-section" id="prices" aria-labelledby="prices-title">
+  <Container>
+    <div class="mx-auto max-w-[64rem] rounded-[1.75rem] bg-primary px-[clamp(1.25rem,0.5rem+3vw,4rem)] py-[clamp(2.5rem,1.5rem+3vw,4.5rem)] text-on-primary">
+      <CenteredHead title={p.title} description={p.description} id="prices-title" tone="dark" />
+      <table class="mx-auto w-full max-w-[44rem] border-collapse text-left">
+        <tbody>
+          {p.rows.map((row) => (
+            <tr class="prices__row border-b">
+              <th scope="row" class="py-5 pr-4 align-baseline font-normal">
+                <span class="block font-heading text-[1.375rem] leading-tight">{row.name}</span>
+                <span class="prices__muted block text-[0.9375rem]">{row.detail}<span class="sm:hidden whitespace-nowrap">, {row.duration}</span></span>
+              </th>
+              <td class="prices__muted py-5 pr-4 text-right align-baseline text-[0.9375rem] whitespace-nowrap max-sm:hidden">{row.duration}</td>
+              <td class="py-5 text-right align-baseline font-heading text-[1.5rem] whitespace-nowrap">{row.price}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </Container>
+</section>
+
+<style is:global>
+  .prices__row { border-color: color-mix(in oklab, var(--color-on-primary) 16%, transparent); }
+  .prices__row:last-child { border-bottom: 0; }
+  .prices__muted { color: color-mix(in oklab, var(--color-on-primary) 70%, transparent); }
+</style>

@@ -1,0 +1,61 @@
+{
+  "about": "Psychotherapy for adults, couples and young people in Toruń and online. We start with one calm conversation.",
+  "contactTitle": "Contact",
+  "copyrightText": "All rights reserved.",
+  "attribution": {
+    "label": "Built by WebScale",
+    "href": "https://webscale.pl/",
+    "prefix": "Created by",
+    "linkLabel": "WebScale"
+  },
+  "aria": {
+    "quickNav": "Quick links and documents",
+    "legalDocs": "Legal documents"
+  },
+  "columns": [
+    {
+      "title": "Services",
+      "links": [
+        { "label": "Individual therapy", "href": "/services/individual-therapy/" },
+        { "label": "Couples therapy", "href": "/services/couples-therapy/" },
+        { "label": "Young people and parents", "href": "/services/young-people/" }
+      ]
+    },
+    {
+      "title": "Tilia",
+      "links": [
+        { "label": "About", "href": "/about/" },
+        { "label": "Our space", "href": "/work/" },
+        { "label": "Contact", "href": "/contact/" }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        { "label": "Privacy Policy", "href": "/privacy-policy/" },
+        { "label": "Terms of Service", "href": "/terms/" },
+        { "label": "Cookies", "href": "/cookies/" }
+      ]
+    }
+  ],
+  "legal": [
+    { "label": "Privacy Policy", "href": "/privacy-policy/" },
+    { "label": "Terms of Service", "href": "/terms/" },
+    { "label": "Cookies", "href": "/cookies/" }
+  ],
+  "newsletter": {
+    "title": "Stay in touch",
+    "description": "Short news from us, a few times a year. No spam.",
+    "placeholder": "Your email address",
+    "consent": "I agree to the privacy policy."
+  },
+  "promo": {
+    "tagline": "First consultation",
+    "title": "Ready to start?",
+    "description": "Ask about available appointments in person or online, and we will arrange a time that suits you.",
+    "ctaLabel": "Contact us",
+    "ctaHref": "/contact/",
+    "imageSrc": "/assets/placeholders/image-landscape.svg",
+    "imageAlt": "Promotional banner graphic"
+  }
+}

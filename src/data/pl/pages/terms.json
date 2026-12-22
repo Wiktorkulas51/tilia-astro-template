@@ -1,0 +1,24 @@
+{
+  "seo": {
+    "title": "Regulamin",
+    "description": "Jak w Tilii działają umawianie, odwoływanie i opłacanie wizyt. Odwołanie do 24 godzin przed wizytą jest bezpłatne, a płatność następuje po każdej sesji."
+  },
+  "label": "Regulamin",
+  "tagline": "Prawne",
+  "title": "Regulamin",
+  "lead": "Jak działają wizyty, odwołania i płatności w gabinecie Tilia.",
+  "sections": [
+    {
+      "heading": "Treści na stronie",
+      "body": "Informacje na stronie opisują pracę gabinetu. Nie zastępują konsultacji z terapeutą."
+    },
+    {
+      "heading": "Umawianie wizyt",
+      "body": "Wizytę umawiasz telefonicznie lub mailowo. Spotykamy się w gabinecie albo online."
+    },
+    {
+      "heading": "Odwołanie i płatność",
+      "body": "Odwołanie do 24 godzin przed wizytą jest bezpłatne. Płatność po każdej sesji gotówką, kartą lub przelewem."
+    }
+  ]
+}

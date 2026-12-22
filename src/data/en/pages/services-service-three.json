@@ -1,0 +1,33 @@
+{
+  "seo": {
+    "title": "Psychotherapy for teenagers and their parents in Toruń",
+    "description": "Psychotherapy for teenagers and consultations for parents in Toruń and online. A parent joins the first consultation, then sessions are one to one."
+  },
+  "label": "Support for young people",
+  "heroImage": {
+    "src": "/images/demo/window-leaves.webp",
+    "alt": "A window of the practice with linden leaves",
+    "note": "220 zł / 50 min"
+  },
+  "tagline": "Support for young people",
+  "title": "Support for young people",
+  "lead": "We support teenagers and advise their parents, in person or online. A first consultation helps us decide the next steps together.",
+  "sections": [
+    {
+      "heading": "Who it is for",
+      "body": "For teenagers who are struggling, and for parents who want to understand how to help."
+    },
+    {
+      "heading": "How we work",
+      "body": "We talk with the young person on their own and agree with parents how to support them at home."
+    },
+    {
+      "heading": "Time and price",
+      "body": "A session lasts 50 minutes and costs 220 zł. Parents have separate consultations."
+    }
+  ],
+  "cta": {
+    "label": "Contact us",
+    "href": "/contact/"
+  }
+}

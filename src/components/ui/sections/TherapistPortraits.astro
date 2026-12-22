@@ -1,0 +1,52 @@
+---
+// Why: trust in therapy comes from the person and their way of working, so each therapist gets a tall
+// portrait, approach, languages and one sentence about how they work, without reviews or ratings.
+import CenteredHead from '@components/ui/molecules/CenteredHead.astro';
+import ImageSlot from '@components/ui/atoms/ImageSlot.astro';
+import Container from '@components/ui/layout/Container.astro';
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+const { home } = getContent(getLocale(Astro));
+const t = home.therapists;
+// The matcher already carries the booking labels, so each portrait reuses them and ends with its own next step.
+const m = home.matcher;
+const quoteMarks = getLocale(Astro) === 'pl' ? ['„', '”'] : ['“', '”'];
+---
+
+<section class="ui-section" id="therapists" aria-labelledby="therapists-title">
+  <Container>
+    <CenteredHead title={t.title} description={t.description} id="therapists-title" />
+    <ul class="therapists__list mx-auto m-0 flex max-w-[76rem] snap-x snap-mandatory list-none gap-4 overflow-x-auto p-0 pb-2 sm:grid sm:snap-none sm:grid-cols-2 sm:gap-x-5 sm:gap-y-12 sm:overflow-visible sm:pb-0 lg:grid-cols-4 [scrollbar-width:thin]" aria-label={t.title}>
+      {t.people.map((person, index) => (
+        <li class:list={['flex w-[78%] shrink-0 snap-start flex-col gap-5 sm:w-auto', index % 2 === 1 && 'lg:mt-16']}>
+          <ImageSlot class="aspect-[3/4] rounded-[1.75rem]" {...person.image} />
+          <div class="flex flex-col gap-1 px-1">
+            <h3 class="m-0 font-heading text-[1.625rem] leading-tight font-normal text-on-surface">{person.name}</h3>
+            <p class="m-0 text-on-surface-variant">{person.role}</p>
+          </div>
+          <p class="m-0 px-1 font-heading text-[1.125rem] leading-snug font-light text-on-surface italic">{quoteMarks[0]}{person.quote}{quoteMarks[1]}</p>
+          <dl class="m-0 grid gap-1.5 px-1 text-[0.9375rem]">
+            <div class="flex gap-2"><dt class="text-on-surface-variant">{t.approachLabel}:</dt><dd class="m-0 text-on-surface">{person.approach}</dd></div>
+            <div class="flex gap-2"><dt class="text-on-surface-variant">{t.languagesLabel}:</dt><dd class="m-0 text-on-surface">{person.languages}</dd></div>
+            <div class="flex gap-2"><dt class="text-on-surface-variant">{m.nextSlotLabel}:</dt><dd class="m-0 font-semibold text-on-surface">{person.nextSlot}</dd></div>
+          </dl>
+          <a class="therapist__book group mx-1 inline-flex w-fit items-center gap-2 border-b border-current pb-0.5 text-[0.9375rem] font-semibold text-primary no-underline" href={m.cta.href} aria-label={`${m.cta.label}: ${person.name}`}>
+            {m.cta.label}
+            <svg viewBox="0 0 24 24" fill="none" class="therapist__book-arrow size-4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </Container>
+</section>
+
+<style is:global>
+  .therapist__book { transition: color 0.2s ease; }
+  .therapist__book-arrow { transition: transform 0.3s cubic-bezier(0.23, 1, 0.32, 1); }
+  .therapist__book:hover { color: var(--color-on-surface); }
+  .therapist__book:hover .therapist__book-arrow { transform: translateX(3px); }
+  .therapist__book:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 4px; border-radius: 2px; }
+  @media (prefers-reduced-motion: reduce) {
+    .therapist__book-arrow { transition: none; }
+  }
+</style>

@@ -1,0 +1,50 @@
+{
+  "title": "Wsparcie dopasowane do Twojej sytuacji",
+  "description": "Pierwsza konsultacja pomaga wspólnie określić, czego potrzebujesz.",
+  "link": {
+    "label": "Wszystkie usługi",
+    "href": "/services/"
+  },
+  "items": [
+    {
+      "title": "Terapia indywidualna",
+      "description": "Przestrzeń do rozmowy o lęku, nastroju i zmianie.",
+      "href": "/services/individual-therapy/",
+      "image": {
+        "src": "/images/demo/hero-room.webp",
+        "alt": "Gabinet z dwoma fotelami",
+        "placeholder": " "
+      }
+    },
+    {
+      "title": "Terapia par",
+      "description": "Rozmowa o relacji, trudnościach i wzajemnych potrzebach.",
+      "href": "/services/couples-therapy/",
+      "image": {
+        "src": "/images/demo/couples-room.webp",
+        "alt": "Gabinet z trzema fotelami",
+        "placeholder": " "
+      }
+    },
+    {
+      "title": "Wsparcie młodzieży",
+      "description": "Konsultacje dla nastolatków i ich rodziców.",
+      "href": "/services/young-people/",
+      "image": {
+        "src": "/images/demo/waiting-room.webp",
+        "alt": "Jasne wnętrze gabinetu",
+        "placeholder": " "
+      }
+    },
+    {
+      "title": "Spotkania online",
+      "description": "Rozmowa z terapeutą z wybranego miejsca.",
+      "href": "/services/",
+      "image": {
+        "src": "/images/demo/online-desk.webp",
+        "alt": "Laptop na biurku w gabinecie",
+        "placeholder": " "
+      }
+    }
+  ]
+}

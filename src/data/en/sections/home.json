@@ -1,0 +1,123 @@
+{
+  "matcher": {
+    "title": "Where to start?",
+    "description": "Three short questions. We will show you someone who works with similar matters and their next free appointment.",
+    "questions": [
+      {
+        "id": "topic",
+        "label": "What brings you here?",
+        "options": [
+          { "id": "anxiety", "label": "Anxiety and tension" },
+          { "id": "mood", "label": "Low mood" },
+          { "id": "relationship", "label": "Relationship" },
+          { "id": "teen", "label": "Child or teenager" },
+          { "id": "crisis", "label": "Crisis, I need help now" }
+        ]
+      },
+      {
+        "id": "form",
+        "label": "How would you like to meet?",
+        "options": [
+          { "id": "office", "label": "At the practice" },
+          { "id": "online", "label": "Online" },
+          { "id": "couple", "label": "Together, as a couple" }
+        ]
+      },
+      {
+        "id": "time",
+        "label": "What time suits you?",
+        "options": [
+          { "id": "morning", "label": "Morning" },
+          { "id": "afternoon", "label": "Afternoon" },
+          { "id": "evening", "label": "Evening" }
+        ]
+      }
+    ],
+    "resultLabel": "A good fit could be",
+    "nextSlotLabel": "Next appointment",
+    "priceLabel": "Session",
+    "cta": { "label": "Book a first consultation", "href": "/contact/" },
+    "note": "This is a suggestion, not a diagnosis. At the first consultation we will check together whether this person and way of working suit you.",
+    "crisis": {
+      "title": "If things feel very hard, do not wait for an appointment",
+      "description": "These numbers are free of charge. If your life or health is in danger, call 112.",
+      "lines": [
+        { "number": "116 123", "label": "Crisis helpline for adults" },
+        { "number": "800 70 2222", "label": "Support centre, 24 hours" },
+        { "number": "116 111", "label": "Helpline for children and young people" },
+        { "number": "112", "label": "Emergency number" }
+      ]
+    }
+  },
+  "situations": {
+    "title": "What people come to us with",
+    "description": "You do not need a name for what is happening. Often the first sentence sounds like this:",
+    "image": { "src": "/images/demo/tea.webp", "alt": "A cup of tea on a wooden table in the waiting room", "placeholder": "A cup of tea on a table" },
+    "items": [
+      { "quote": "For months I have been waking up with a knot in my stomach and I do not know why.", "service": "Individual therapy", "href": "/services/individual-therapy/" },
+      { "quote": "I have no energy for things that used to make me happy.", "service": "Individual therapy", "href": "/services/individual-therapy/" },
+      { "quote": "We argue about small things and talk to each other less and less.", "service": "Couples therapy", "href": "/services/couples-therapy/" },
+      { "quote": "My son has shut himself in his room and stopped talking to us.", "service": "Support for teenagers", "href": "/services/young-people/" },
+      { "quote": "I live abroad and want to talk in Polish.", "service": "Online sessions", "href": "/services/" }
+    ]
+  },
+  "therapists": {
+    "title": "The people you will talk to",
+    "description": "Each of us works under regular supervision and follows the code of ethics of our professional society.",
+    "approachLabel": "Approach",
+    "languagesLabel": "Languages",
+    "people": [
+      { "id": "anna", "name": "Anna Maj", "role": "Psychotherapist", "approach": "integrative", "languages": "Polish, English", "quote": "We start with what is hardest right now. The rest can wait.", "price": "PLN 220, 50 min", "nextSlot": "Tuesday, 17:00", "topics": ["anxiety", "mood"], "forms": ["office", "online"], "times": ["afternoon", "morning"], "image": { "src": "/images/demo/therapist-anna.webp", "alt": "Anna Maj sitting in an armchair in a bright room", "placeholder": "Portrait of a therapist" } },
+      { "id": "michal", "name": "Michał Lis", "role": "Psychotherapist", "approach": "cognitive behavioural", "languages": "Polish", "quote": "We look for concrete ways to handle anxiety that you can try between sessions.", "price": "PLN 220, 50 min", "nextSlot": "Wednesday, 19:00", "topics": ["anxiety", "mood"], "forms": ["office", "online"], "times": ["evening"], "image": { "src": "/images/demo/therapist-02.webp", "alt": "Michał Lis wearing glasses, sitting in an armchair", "placeholder": "Portrait of a therapist" } },
+      { "id": "ewa", "name": "Ewa Nowak", "role": "Couples and family psychotherapist", "approach": "systemic", "languages": "Polish", "quote": "In couples sessions nobody is to blame. We look at what happens between you.", "price": "PLN 280, 75 min", "nextSlot": "Thursday, 18:00", "topics": ["relationship"], "forms": ["couple", "office"], "times": ["afternoon", "evening"], "image": { "src": "/images/demo/therapist-03.webp", "alt": "Ewa Nowak sitting in a blue armchair", "placeholder": "Portrait of a therapist" } },
+      { "id": "jakub", "name": "Jakub Wrona", "role": "Child and adolescent psychotherapist", "approach": "integrative", "languages": "Polish, English", "quote": "I talk with the teenager on their own and agree with parents how to support them at home.", "price": "PLN 220, 50 min", "nextSlot": "Friday, 10:00", "topics": ["teen", "mood"], "forms": ["office", "online"], "times": ["morning", "afternoon"], "image": { "src": "/images/demo/therapist-04.webp", "alt": "Jakub Wrona in a dark sweater, sitting in an armchair", "placeholder": "Portrait of a therapist" } }
+    ]
+  },
+  "firstMeeting": {
+    "title": "The first meeting is a conversation, not an exam",
+    "paragraphs": [
+      "You do not need to prepare or know where to begin. You come to the tenement on Szeroka Street, sit in the waiting room with a cup of tea, and your therapist meets you at the agreed time.",
+      "For 50 minutes we talk about what brings you here and what you hope for. You can say as much as you want, about whatever you want. If you prefer online, a quiet place and headphones are enough.",
+      "At the end we tell you how we see further work: how often sessions could be, roughly how long therapy might take and whether this form suits you. You decide after the meeting, without any rush."
+    ],
+    "images": [
+      { "src": "/images/demo/waiting-room.webp", "alt": "A bright waiting room with armchairs and a window", "placeholder": "Waiting room" },
+      { "src": "/images/demo/couples-room.webp", "alt": "A room with three armchairs for couples sessions", "placeholder": "Couples room" },
+      { "src": "/images/demo/online-desk.webp", "alt": "A laptop and a mug on the desk for online sessions", "placeholder": "Desk for online sessions" }
+    ]
+  },
+  "prices": {
+    "title": "What it costs",
+    "description": "You pay after each session, by cash, card or bank transfer. Cancelling up to 24 hours before the appointment is free.",
+    "rows": [
+      { "name": "Consultation", "detail": "first meeting, 1 to 3 sessions", "duration": "50 min", "price": "PLN 220" },
+      { "name": "Individual session", "detail": "at the practice", "duration": "50 min", "price": "PLN 220" },
+      { "name": "Couples session", "detail": "in the couples room", "duration": "75 min", "price": "PLN 280" },
+      { "name": "Online session", "detail": "individual or for a teenager", "duration": "50 min", "price": "PLN 220" }
+    ]
+  },
+  "faq": {
+    "title": "Questions before your first visit",
+    "items": [
+      { "question": "Is my problem serious enough?", "answer": "If something gets in the way of your daily life or has been bothering you for a long time, that is reason enough to talk. At the consultation we will decide together whether therapy is a good step for you." },
+      { "question": "Do I need a referral?", "answer": "No. You do not need a referral for psychotherapy at a private practice. Just book an appointment by phone or email." },
+      { "question": "How long does therapy last?", "answer": "It depends on what brings you here. Sometimes a few meetings are enough, sometimes the work takes several months or longer. We come back to this question during therapy." },
+      { "question": "Will what I say stay between us?", "answer": "Yes. We are bound by professional confidentiality. The exceptions are narrow and concern danger to life, which we explain openly at the first meeting." },
+      { "question": "Can a teenager come alone?", "answer": "A minor comes to the first consultation with a parent or guardian. Further sessions are usually one to one, and parents have separate consultations." }
+    ]
+  },
+  "contact": {
+    "title": "Where to find us",
+    "description": "The practice is on the first floor of a tenement in the Old Town. It is quiet inside and the waiting room is separate from the therapy rooms.",
+    "image": { "src": "/images/demo/window-leaves.webp", "alt": "The practice window with linden leaves", "placeholder": "Window with linden leaves" },
+    "addressLabel": "Address",
+    "hoursLabel": "Hours",
+    "phoneLabel": "Phone",
+    "directions": [
+      { "label": "By tram", "text": "Plac Rapackiego stop, a 5 minute walk." },
+      { "label": "By car", "text": "Paid parking zone by Wały gen. Sikorskiego." },
+      { "label": "Entrance", "text": "Gate from Szeroka Street, intercom “Tilia”, first floor." }
+    ],
+    "cta": { "label": "Book a consultation", "href": "/contact/" }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Zrób pierwszy krok w swoim tempie",
+  "description": "Zapytaj o dostępne terminy w gabinecie lub online.",
+  "cta": {
+    "label": "Umów konsultację",
+    "href": "/contact/"
+  }
+}

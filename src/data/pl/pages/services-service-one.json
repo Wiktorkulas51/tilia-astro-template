@@ -1,0 +1,33 @@
+{
+  "seo": {
+    "title": "Terapia indywidualna",
+    "description": "Psychoterapia indywidualna dla dorosłych w Toruniu i online. Zaczynamy od konsultacji i wspólnie ustalamy cele oraz kolejne kroki."
+  },
+  "label": "Terapia indywidualna",
+  "heroImage": {
+    "src": "/images/demo/waiting-room.webp",
+    "alt": "Jasny gabinet psychoterapii",
+    "note": "220 zł / 50 min"
+  },
+  "tagline": "Terapia indywidualna",
+  "title": "Terapia indywidualna",
+  "lead": "Porozmawiaj o tym, co Cię obciąża. Zaczynamy od konsultacji i razem ustalamy kolejne kroki.",
+  "sections": [
+    {
+      "heading": "Dla kogo",
+      "body": "Dla dorosłych, którzy chcą zrozumieć, co się z nimi dzieje, i poszukać wsparcia w rozmowie."
+    },
+    {
+      "heading": "Jak pracujemy",
+      "body": "Wspólnie ustalamy cele i sposób pracy, z poszanowaniem Twojego tempa."
+    },
+    {
+      "heading": "Czas i cena",
+      "body": "Sesja trwa 50 minut i kosztuje 220 zł. O długości terapii rozmawiamy wspólnie."
+    }
+  ],
+  "cta": {
+    "label": "Skontaktuj się",
+    "href": "/contact/"
+  }
+}

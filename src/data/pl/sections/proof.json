@@ -1,0 +1,23 @@
+{
+  "title": "Przestrzeń na uważną rozmowę",
+  "description": "Spotykamy się w Toruniu i online, dbając o poufność i Twoje tempo.",
+  "image": {
+    "src": "/images/demo/waiting-room.webp",
+    "alt": "Jasne wnętrze gabinetu z fotelami",
+    "placeholder": " "
+  },
+  "stats": [
+    {
+      "value": "50 min",
+      "label": "sesja indywidualna"
+    },
+    {
+      "value": "75 min",
+      "label": "sesja par"
+    },
+    {
+      "value": "online",
+      "label": "lub w gabinecie"
+    }
+  ]
+}

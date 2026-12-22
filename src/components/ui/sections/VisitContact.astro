@@ -1,0 +1,58 @@
+---
+// Why: a first visit feels easier when you know exactly how to get in, so contact describes the way to the door
+// (tram, parking, gate and intercom) next to the window photo, ending on one calm call to action.
+import CenteredHead from '@components/ui/molecules/CenteredHead.astro';
+import Button from '@components/ui/atoms/Button.astro';
+import ImageSlot from '@components/ui/atoms/ImageSlot.astro';
+import Container from '@components/ui/layout/Container.astro';
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+const { home, company } = getContent(getLocale(Astro));
+const c = home.contact;
+const phoneHref = `tel:${company.phone.replace(/\s+/g, '')}`;
+---
+
+<section class="ui-section" id="visit" aria-labelledby="visit-title">
+  <Container>
+    <CenteredHead title={c.title} description={c.description} id="visit-title" />
+    <div class="mx-auto grid max-w-[68rem] items-stretch gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div class="flex flex-col gap-8 rounded-[1.75rem] bg-brand-cream p-[clamp(1.5rem,1rem+2vw,3rem)]">
+        <dl class="m-0 grid gap-5 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
+          <div class="flex flex-col gap-1">
+            <dt class="text-sm text-on-surface-variant">{c.addressLabel}</dt>
+            <dd class="m-0 font-heading text-[1.25rem] leading-snug text-on-surface">{company.address}<br />{company.zipCode} {company.city}</dd>
+          </div>
+          <div class="order-last col-span-full flex flex-col gap-1">
+            <dt class="text-sm text-on-surface-variant">{c.hoursLabel}</dt>
+            <dd class="m-0 font-heading text-[1.25rem] leading-snug text-on-surface">{company.hours}</dd>
+          </div>
+          <div class="flex flex-col gap-1">
+            <dt class="text-sm text-on-surface-variant">{c.phoneLabel}</dt>
+            <dd class="m-0 font-heading text-[1.25rem] leading-snug"><a class="visit__phone whitespace-nowrap text-on-surface no-underline" href={phoneHref}>{company.phone}</a></dd>
+          </div>
+        </dl>
+        <ul class="m-0 grid list-none gap-3 border-t border-outline-variant p-0 pt-6">
+          {c.directions.map((item) => (
+            <li class="grid gap-1 sm:grid-cols-[8rem_1fr] sm:gap-4">
+              <span class="text-[0.9375rem] font-semibold text-on-surface">{item.label}</span>
+              <span class="text-[0.9375rem] text-on-surface-variant">{item.text}</span>
+            </li>
+          ))}
+        </ul>
+        <Button href={c.cta.href} variant="primary" size="lg" class="mt-auto w-full sm:w-fit">{c.cta.label}</Button>
+      </div>
+      <ImageSlot class="aspect-[4/3] rounded-[1.75rem] lg:aspect-auto lg:min-h-[28rem] lg:-mr-[clamp(0rem,-6rem+8vw,4rem)]" {...c.image} />
+    </div>
+  </Container>
+</section>
+
+<style is:global>
+  .visit__phone {
+    background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+    transition: background-size 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .visit__phone:hover, .visit__phone:focus-visible { background-size: 100% 1px; }
+  @media (prefers-reduced-motion: reduce) {
+    .visit__phone { transition: none; }
+  }
+</style>

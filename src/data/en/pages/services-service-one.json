@@ -1,0 +1,33 @@
+{
+  "seo": {
+    "title": "Individual therapy in Toruń and online, 50 minute sessions",
+    "description": "Individual psychotherapy for adults. A first consultation to talk about your needs, agree on goals and choose the next steps, at a pace that suits you."
+  },
+  "label": "Individual therapy",
+  "heroImage": {
+    "src": "/images/demo/waiting-room.webp",
+    "alt": "A bright psychotherapy room",
+    "note": "220 zł / 50 min"
+  },
+  "tagline": "Individual therapy",
+  "title": "Individual therapy",
+  "lead": "Talk about what is weighing on you. We start with a first consultation and agree on the next steps together.",
+  "sections": [
+    {
+      "heading": "Who it is for",
+      "body": "For adults who want to understand what is going on and find support through conversation."
+    },
+    {
+      "heading": "How we work",
+      "body": "We agree on goals and a way of working together, respecting your pace."
+    },
+    {
+      "heading": "Time and price",
+      "body": "A session lasts 50 minutes and costs 220 zł. We agree how long the therapy lasts together."
+    }
+  ],
+  "cta": {
+    "label": "Contact us",
+    "href": "/contact/"
+  }
+}

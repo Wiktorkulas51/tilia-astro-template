@@ -1,0 +1,97 @@
+---
+// Why: professional ethics rule out client testimonials for a therapy practice, so this slot
+// presents the working principles on a mist plane instead of star ratings and quotes.
+import Heading from '@components/ui/atoms/Heading.astro';
+import Text from '@components/ui/atoms/Text.astro';
+import Container from '@components/ui/layout/Container.astro';
+import Section from '@components/ui/layout/Section.astro';
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+const { testimonials } = getContent(getLocale(Astro));
+---
+
+<Section>
+  <Container>
+    <div class="practice-principles">
+      <div class="practice-principles__head">
+        <Heading level={2} variant="section-title">{testimonials.title}</Heading>
+        <p class="practice-principles__fact">
+          <strong>{testimonials.rating.score}</strong>
+          <span>{testimonials.rating.label}</span>
+        </p>
+      </div>
+      <ul class="practice-principles__list">
+        {testimonials.items.map((item) => (
+          <li class="practice-principles__item">
+            <h3 class="practice-principles__name">{item.role}</h3>
+            <Text variant="body" class="practice-principles__text">{item.quote}</Text>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </Container>
+</Section>
+
+<style is:global>
+  .practice-principles {
+    display: grid;
+    gap: clamp(2rem, 1.5rem + 2vw, 3.5rem);
+    padding: clamp(1.75rem, 1rem + 3.5vw, 4.5rem);
+    border-radius: 1.75rem;
+    background: var(--color-brand-accent);
+    color: var(--ui-text-on-light);
+  }
+  .practice-principles__head {
+    display: grid;
+    gap: 1.5rem;
+    align-content: start;
+  }
+  .practice-principles__fact {
+    display: flex;
+    align-items: baseline;
+    gap: 0.75rem;
+    margin: 0;
+    color: var(--ui-text-on-light-subtle);
+  }
+  .practice-principles__fact strong {
+    font-family: var(--font-heading);
+    font-weight: 300;
+    font-size: 2.5rem;
+    line-height: 1;
+    color: var(--ui-text-on-light);
+  }
+  .practice-principles__list {
+    display: grid;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .practice-principles__item {
+    display: grid;
+    gap: 0.5rem;
+    padding: 1.5rem 0;
+    border-top: 1px solid color-mix(in oklab, var(--color-brand-primary) 18%, transparent);
+  }
+  .practice-principles__item:last-child { padding-bottom: 0; }
+  .practice-principles__name {
+    margin: 0;
+    font-family: var(--font-heading);
+    font-weight: 400;
+    font-size: clamp(1.35rem, 1.1rem + 1vw, 1.75rem);
+    line-height: 1.2;
+  }
+  .practice-principles__text {
+    max-width: 52ch;
+    color: var(--ui-text-on-light-subtle);
+  }
+  @media (min-width: 64rem) {
+    .practice-principles {
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    }
+    .practice-principles__item {
+      grid-template-columns: 12rem minmax(0, 1fr);
+      gap: 2rem;
+      align-items: baseline;
+    }
+  }
+</style>

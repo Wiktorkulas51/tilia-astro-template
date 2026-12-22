@@ -1,0 +1,23 @@
+{
+  "title": "Możesz zacząć od rozmowy",
+  "titleAccent": "rozmowy",
+  "description": "Wspieramy osoby dorosłe, pary i młodzież w gabinecie w Toruniu oraz online.",
+  "primaryCta": {
+    "label": "Umów konsultację",
+    "href": "/contact/"
+  },
+  "secondaryCta": {
+    "label": "Poznaj gabinet",
+    "href": "/about/"
+  },
+  "rating": {
+    "score": "wtorek, 17:00",
+    "label": "Najbliższy wolny termin"
+  },
+  "image": {
+    "alt": "Dwa fotele w jasnym gabinecie psychoterapii",
+    "placeholder": "Miejsce na zdjęcie, 16:9. Spokojny gabinet z dwoma fotelami i oknem.",
+    "src": "/images/demo/hero-room.webp"
+  },
+  "imageNote": "Online lub w gabinecie"
+}

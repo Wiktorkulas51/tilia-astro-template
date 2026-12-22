@@ -1,0 +1,23 @@
+{
+  "title": "A space for a thoughtful conversation",
+  "description": "We meet in Toruń and online, with care for confidentiality and your pace.",
+  "image": {
+    "src": "/images/demo/waiting-room.webp",
+    "alt": "A bright practice room with armchairs",
+    "placeholder": " "
+  },
+  "stats": [
+    {
+      "value": "50 min",
+      "label": "individual session"
+    },
+    {
+      "value": "75 min",
+      "label": "couples session"
+    },
+    {
+      "value": "online",
+      "label": "or in person"
+    }
+  ]
+}

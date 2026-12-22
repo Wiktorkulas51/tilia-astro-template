@@ -1,0 +1,47 @@
+{
+  "items": [
+    {
+      "label": "O nas",
+      "href": "/about/"
+    },
+    {
+      "label": "Usługi",
+      "href": "/services/",
+      "children": [
+        {
+          "label": "Terapia indywidualna",
+          "href": "/services/individual-therapy/"
+        },
+        {
+          "label": "Terapia par",
+          "href": "/services/couples-therapy/"
+        },
+        {
+          "label": "Młodzież i rodzice",
+          "href": "/services/young-people/"
+        }
+      ]
+    },
+    {
+      "label": "Przestrzeń",
+      "href": "/work/"
+    },
+    {
+      "label": "Kontakt",
+      "href": "/contact/"
+    }
+  ],
+  "cta": {
+    "label": "Umów konsultację",
+    "href": "/contact/",
+    "hoverLabel": "Umów rozmowę"
+  },
+  "aria": {
+    "menuOpen": "Otwórz menu nawigacji",
+    "menuClose": "Zamknij menu nawigacji",
+    "menuExpand": "Rozwiń podmenu",
+    "navMain": "Główna nawigacja",
+    "drawer": "Menu nawigacji",
+    "language": "Język"
+  }
+}

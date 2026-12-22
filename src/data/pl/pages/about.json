@@ -1,0 +1,33 @@
+{
+  "seo": {
+    "title": "O nas",
+    "description": "W Tilii spotykamy się w gabinecie w Toruniu i online."
+  },
+  "label": "O nas",
+  "heroImage": {
+    "src": "/images/demo/hero-room.webp",
+    "alt": "Terapeutka przygotowuje gabinet przed sesją",
+    "note": "12 lat na rynku"
+  },
+  "tagline": "O nas",
+  "title": "Miejsce na rozmowę w Twoim tempie",
+  "lead": "W Tilii spotykamy się w gabinecie w Toruniu i online.",
+  "sections": [
+    {
+      "heading": "Kim jesteśmy",
+      "body": "Zespół terapeutów pracujących z dorosłymi, parami i młodzieżą."
+    },
+    {
+      "heading": "Jak pracujemy",
+      "body": "Słuchamy bez oceniania, wspólnie ustalamy cele i regularnie korzystamy z superwizji."
+    },
+    {
+      "heading": "Poufność",
+      "body": "Dbamy o bezpieczne warunki rozmowy i szacunek dla Twojego tempa."
+    }
+  ],
+  "cta": {
+    "label": "Skontaktuj się",
+    "href": "/contact/"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "fullName": "Tilia Gabinet Psychoterapii",
+  "name": "Tilia",
+  "branding": {
+    "icon": "leaf",
+    "font": "Manrope",
+    "tagline": "Przestrzeń na rozmowę i zmianę.",
+    "logoImage": "/assets/brand/logo.svg",
+    "favicon": "/favicon.svg",
+    "logoSuffix": "Logo"
+  },
+  "tagline": "Przestrzeń na rozmowę i zmianę.",
+  "email": "kontakt@tilia-torun.pl",
+  "phone": "+48 56 621 48 37",
+  "address": "ul. Szeroka 18",
+  "zipCode": "87-100",
+  "city": "Toruń",
+  "hours": "Poniedziałek do piątku, 9:00 do 20:00",
+  "socials": {
+    "instagram": "https://instagram.com/",
+    "linkedin": "https://linkedin.com/"
+  }
+}

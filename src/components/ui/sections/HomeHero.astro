@@ -1,0 +1,161 @@
+---
+// Why: a panoramic room photo carries the calm; a linen plane rising from below holds the message,
+// and a single appointment card answers "when can I come" without a stats row.
+import Heading from '@components/ui/atoms/Heading.astro';
+import Text from '@components/ui/atoms/Text.astro';
+import Button from '@components/ui/atoms/Button.astro';
+import ImageSlot from '@components/ui/atoms/ImageSlot.astro';
+import Container from '@components/ui/layout/Container.astro';
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+const { hero } = getContent(getLocale(Astro));
+
+const accentIndex = hero.titleAccent ? hero.title.lastIndexOf(hero.titleAccent) : -1;
+const titleBefore = accentIndex >= 0 ? hero.title.slice(0, accentIndex) : hero.title;
+const titleAfter = accentIndex >= 0 ? hero.title.slice(accentIndex + hero.titleAccent!.length) : '';
+---
+
+<section class="home-hero" data-motion-section>
+  <Container width="frame">
+    <div class="home-hero__frame">
+      <ImageSlot class="home-hero__media" {...hero.image} loading="eager">
+        <span class="home-hero__leaves" aria-hidden="true"></span>
+        <div class="home-hero__slot">
+          <p class="home-hero__slot-label">{hero.rating.label}</p>
+          <p class="home-hero__slot-value">{hero.rating.score}</p>
+          <p class="home-hero__slot-note">{hero.imageNote}</p>
+        </div>
+      </ImageSlot>
+
+      <div class="home-hero__plane">
+        <Heading level={1} variant="hero" class="home-hero__title">
+          {titleBefore}{accentIndex >= 0 && <em class="home-hero__accent">{hero.titleAccent}</em>}{titleAfter}
+        </Heading>
+        <Text variant="lead" class="home-hero__lead">{hero.description}</Text>
+        <div class="home-hero__actions">
+          <Button href={hero.primaryCta.href} variant="primary" size="lg">{hero.primaryCta.label}</Button>
+          <Button href={hero.secondaryCta.href} variant="ghost" size="lg" class="home-hero__ghost">{hero.secondaryCta.label}</Button>
+        </div>
+      </div>
+    </div>
+  </Container>
+</section>
+
+<style is:global>
+  .home-hero {
+    padding-top: calc(var(--site-header-height, 5.75rem) + 0.75rem);
+    padding-bottom: 1rem;
+  }
+  .home-hero__frame {
+    position: relative;
+    display: grid;
+  }
+  .home-hero__media {
+    height: clamp(22rem, 58vw, 40rem);
+    border-radius: 1.75rem;
+  }
+  .home-hero__media > img {
+    object-position: 62% 50%;
+  }
+  /* Slow dappled light suggests linden leaves outside the window; purely decorative. */
+  .home-hero__leaves {
+    position: absolute;
+    inset: -10%;
+    pointer-events: none;
+    background:
+      radial-gradient(ellipse 18% 12% at 22% 30%, color-mix(in oklab, var(--color-brand-primary) 22%, transparent), transparent 70%),
+      radial-gradient(ellipse 12% 9% at 34% 18%, color-mix(in oklab, var(--color-brand-primary) 16%, transparent), transparent 70%),
+      radial-gradient(ellipse 14% 10% at 12% 52%, color-mix(in oklab, var(--color-brand-primary) 14%, transparent), transparent 70%),
+      radial-gradient(ellipse 50% 60% at 85% 20%, color-mix(in oklab, var(--color-tertiary) 22%, transparent), transparent 70%);
+    mix-blend-mode: multiply;
+    filter: blur(14px);
+    animation: home-hero-leaves 26s ease-in-out infinite alternate;
+  }
+  @keyframes home-hero-leaves {
+    from { transform: translate3d(0, 0, 0) rotate(0deg); }
+    to { transform: translate3d(3%, 2%, 0) rotate(1.5deg); }
+  }
+  .home-hero__slot {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    display: grid;
+    gap: 0.15rem;
+    padding: 0.9rem 1.1rem 1rem;
+    border-radius: 1rem;
+    background: var(--color-brand-cream);
+    color: var(--ui-text-on-light);
+    box-shadow: var(--ui-elevation-soft);
+  }
+  .home-hero__slot p { margin: 0; }
+  .home-hero__slot-label {
+    font-size: 0.8125rem;
+    color: var(--ui-text-on-light-subtle);
+  }
+  .home-hero__slot-value {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    line-height: 1.15;
+  }
+  .home-hero__slot-note {
+    font-size: 0.875rem;
+    font-weight: 600;
+  }
+  .home-hero__plane {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+    margin: -4.5rem 0.75rem 0;
+    padding: clamp(1.5rem, 1rem + 2.5vw, 3rem);
+    border-radius: 1.5rem;
+    background: var(--color-brand-cream);
+    box-shadow: var(--ui-elevation-soft);
+  }
+  .home-hero__title {
+    max-width: 16ch;
+    color: var(--ui-text-on-light);
+    font-weight: 300;
+    font-size: clamp(2.5rem, 1.6rem + 3.6vw, 4.75rem);
+    line-height: 1.04;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+  .home-hero__accent {
+    font-style: italic;
+    font-weight: 400;
+    background-image: linear-gradient(var(--color-tertiary), var(--color-tertiary));
+    background-repeat: no-repeat;
+    background-size: 100% 0.09em;
+    background-position: 0 92%;
+  }
+  .home-hero__lead {
+    max-width: 42ch;
+    text-wrap: pretty;
+  }
+  .home-hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 0.75rem;
+    margin-top: 0.5rem;
+  }
+  .home-hero__ghost {
+    color: var(--ui-text-on-light);
+  }
+  @media (min-width: 64rem) {
+    .home-hero__slot {
+      top: 1.75rem;
+      right: 1.75rem;
+      padding: 1.1rem 1.4rem 1.2rem;
+    }
+    .home-hero__slot-value { font-size: 1.85rem; }
+    .home-hero__plane {
+      width: min(46rem, 58%);
+      margin: -15rem 0 0 2.5rem;
+      border-radius: 1.75rem;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .home-hero__leaves { animation: none; }
+  }
+</style>

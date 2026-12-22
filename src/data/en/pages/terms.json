@@ -1,0 +1,24 @@
+{
+  "seo": {
+    "title": "Terms of Service for booking appointments at Tilia in Toruń",
+    "description": "How booking, cancelling and paying for appointments at Tilia works. Cancelling up to 24 hours before the appointment is free, and you pay after each session."
+  },
+  "label": "Terms",
+  "tagline": "Legal",
+  "title": "Terms of Service.",
+  "lead": "How appointments, cancellations and payments work at Tilia.",
+  "sections": [
+    {
+      "heading": "Using this website",
+      "body": "Content on this site gives general information about our practice. It does not replace a consultation with a therapist."
+    },
+    {
+      "heading": "Appointments",
+      "body": "Book by phone or email. We meet at the practice or online."
+    },
+    {
+      "heading": "Cancellation and payment",
+      "body": "Cancelling up to 24 hours before the appointment is free. You pay after each session by cash, card or bank transfer."
+    }
+  ]
+}

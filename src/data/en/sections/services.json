@@ -1,0 +1,50 @@
+{
+  "title": "Support for your circumstances",
+  "description": "An initial consultation helps us understand what you need.",
+  "link": {
+    "label": "All services",
+    "href": "/services/"
+  },
+  "items": [
+    {
+      "title": "Individual therapy",
+      "description": "Space to talk about anxiety, mood and change.",
+      "href": "/services/individual-therapy/",
+      "image": {
+        "src": "/images/demo/hero-room.webp",
+        "alt": "Therapy room with two armchairs",
+        "placeholder": " "
+      }
+    },
+    {
+      "title": "Couples therapy",
+      "description": "A conversation about your relationship and needs.",
+      "href": "/services/couples-therapy/",
+      "image": {
+        "src": "/images/demo/couples-room.webp",
+        "alt": "Therapy room with three armchairs",
+        "placeholder": " "
+      }
+    },
+    {
+      "title": "Support for young people",
+      "description": "Consultations for teenagers and their parents.",
+      "href": "/services/young-people/",
+      "image": {
+        "src": "/images/demo/waiting-room.webp",
+        "alt": "Bright practice interior",
+        "placeholder": " "
+      }
+    },
+    {
+      "title": "Online sessions",
+      "description": "Talk to a therapist from your chosen place.",
+      "href": "/services/",
+      "image": {
+        "src": "/images/demo/online-desk.webp",
+        "alt": "Laptop on a desk in the practice",
+        "placeholder": " "
+      }
+    }
+  ]
+}

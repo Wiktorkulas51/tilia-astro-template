@@ -1,0 +1,123 @@
+{
+  "matcher": {
+    "title": "Od czego zacząć?",
+    "description": "Trzy krótkie pytania. Pokażemy osobę, która pracuje z podobnymi sprawami, i jej najbliższy wolny termin.",
+    "questions": [
+      {
+        "id": "topic",
+        "label": "Z czym przychodzisz?",
+        "options": [
+          { "id": "anxiety", "label": "Lęk i napięcie" },
+          { "id": "mood", "label": "Obniżony nastrój" },
+          { "id": "relationship", "label": "Związek" },
+          { "id": "teen", "label": "Dziecko lub nastolatek" },
+          { "id": "crisis", "label": "Kryzys, potrzebuję pomocy teraz" }
+        ]
+      },
+      {
+        "id": "form",
+        "label": "Jak chcesz się spotykać?",
+        "options": [
+          { "id": "office", "label": "W gabinecie" },
+          { "id": "online", "label": "Online" },
+          { "id": "couple", "label": "We dwoje, jako para" }
+        ]
+      },
+      {
+        "id": "time",
+        "label": "Jaka pora Ci pasuje?",
+        "options": [
+          { "id": "morning", "label": "Rano" },
+          { "id": "afternoon", "label": "Po południu" },
+          { "id": "evening", "label": "Wieczorem" }
+        ]
+      }
+    ],
+    "resultLabel": "Może Ci pasować",
+    "nextSlotLabel": "Najbliższy termin",
+    "priceLabel": "Sesja",
+    "cta": { "label": "Umów pierwszą konsultację", "href": "/contact/" },
+    "note": "To podpowiedź, nie diagnoza. Na pierwszej konsultacji wspólnie sprawdzimy, czy ta osoba i forma pracy są dla Ciebie dobre.",
+    "crisis": {
+      "title": "Jeśli jest Ci bardzo trudno, nie czekaj na wizytę",
+      "description": "Te numery działają bezpłatnie. Jeśli Twoje życie lub zdrowie jest zagrożone, dzwoń pod 112.",
+      "lines": [
+        { "number": "116 123", "label": "Kryzysowy telefon zaufania dla dorosłych" },
+        { "number": "800 70 2222", "label": "Centrum wsparcia, całą dobę" },
+        { "number": "116 111", "label": "Telefon zaufania dla dzieci i młodzieży" },
+        { "number": "112", "label": "Numer alarmowy" }
+      ]
+    }
+  },
+  "situations": {
+    "title": "Z czym przychodzą do nas ludzie",
+    "description": "Nie trzeba mieć nazwy na to, co się dzieje. Często pierwsze zdanie brzmi tak:",
+    "image": { "src": "/images/demo/tea.webp", "alt": "Kubek herbaty na drewnianym stoliku w poczekalni", "placeholder": "Kubek herbaty na stoliku" },
+    "items": [
+      { "quote": "Od miesięcy budzę się z ściśniętym żołądkiem i nie wiem dlaczego.", "service": "Terapia indywidualna", "href": "/services/individual-therapy/" },
+      { "quote": "Nie mam siły na rzeczy, które kiedyś mnie cieszyły.", "service": "Terapia indywidualna", "href": "/services/individual-therapy/" },
+      { "quote": "Kłócimy się o drobiazgi i coraz mniej ze sobą rozmawiamy.", "service": "Terapia par", "href": "/services/couples-therapy/" },
+      { "quote": "Mój syn zamknął się w pokoju i przestał z nami rozmawiać.", "service": "Wsparcie młodzieży", "href": "/services/young-people/" },
+      { "quote": "Mieszkam za granicą i chcę rozmawiać po polsku.", "service": "Spotkania online", "href": "/services/" }
+    ]
+  },
+  "therapists": {
+    "title": "Osoby, z którymi porozmawiasz",
+    "description": "Każda z nas i każdy z nas pracuje pod regularną superwizją i zgodnie z kodeksem etyki swojego towarzystwa.",
+    "approachLabel": "Nurt",
+    "languagesLabel": "Języki",
+    "people": [
+      { "id": "anna", "name": "Anna Maj", "role": "Psychoterapeutka", "approach": "integracyjny", "languages": "polski, angielski", "quote": "Zaczynamy od tego, co jest teraz najtrudniejsze. Reszta może poczekać.", "price": "220 zł, 50 min", "nextSlot": "wtorek, 17:00", "topics": ["anxiety", "mood"], "forms": ["office", "online"], "times": ["afternoon", "morning"], "image": { "src": "/images/demo/therapist-anna.webp", "alt": "Anna Maj siedzi w fotelu w jasnym gabinecie", "placeholder": "Portret terapeutki" } },
+      { "id": "michal", "name": "Michał Lis", "role": "Psychoterapeuta", "approach": "poznawczo-behawioralny", "languages": "polski", "quote": "Szukamy konkretnych sposobów na lęk, które sprawdzisz między sesjami.", "price": "220 zł, 50 min", "nextSlot": "środa, 19:00", "topics": ["anxiety", "mood"], "forms": ["office", "online"], "times": ["evening"], "image": { "src": "/images/demo/therapist-02.webp", "alt": "Michał Lis w okularach siedzi w fotelu", "placeholder": "Portret terapeuty" } },
+      { "id": "ewa", "name": "Ewa Nowak", "role": "Psychoterapeutka par i rodzin", "approach": "systemowy", "languages": "polski", "quote": "W gabinecie dla par nikt nie jest winny. Patrzymy na to, co dzieje się między wami.", "price": "280 zł, 75 min", "nextSlot": "czwartek, 18:00", "topics": ["relationship"], "forms": ["couple", "office"], "times": ["afternoon", "evening"], "image": { "src": "/images/demo/therapist-03.webp", "alt": "Ewa Nowak siedzi w niebieskim fotelu", "placeholder": "Portret terapeutki" } },
+      { "id": "jakub", "name": "Jakub Wrona", "role": "Psychoterapeuta dzieci i młodzieży", "approach": "integracyjny", "languages": "polski, angielski", "quote": "Z nastolatkiem rozmawiam osobno, a z rodzicami ustalam, jak go wspierać w domu.", "price": "220 zł, 50 min", "nextSlot": "piątek, 10:00", "topics": ["teen", "mood"], "forms": ["office", "online"], "times": ["morning", "afternoon"], "image": { "src": "/images/demo/therapist-04.webp", "alt": "Jakub Wrona w ciemnym swetrze siedzi w fotelu", "placeholder": "Portret terapeuty" } }
+    ]
+  },
+  "firstMeeting": {
+    "title": "Pierwsze spotkanie to rozmowa, nie egzamin",
+    "paragraphs": [
+      "Nie musisz się przygotowywać ani wiedzieć, od czego zacząć. Przychodzisz do kamienicy przy Szerokiej, siadasz w poczekalni z herbatą, a terapeutka albo terapeuta odbiera Cię o umówionej godzinie.",
+      "Przez 50 minut rozmawiamy o tym, co Cię sprowadza i czego oczekujesz. Możesz mówić tyle, ile chcesz, i o tym, o czym chcesz. Jeśli wolisz online, wystarczy spokojne miejsce i słuchawki.",
+      "Na koniec mówimy, jak widzimy dalszą pracę: jak często mogłyby być spotkania, ile mniej więcej mogłaby trwać terapia i czy ta forma jest dla Ciebie dobra. Decyzję podejmujesz po spotkaniu, bez pośpiechu."
+    ],
+    "images": [
+      { "src": "/images/demo/waiting-room.webp", "alt": "Jasna poczekalnia z fotelami i oknem", "placeholder": "Poczekalnia" },
+      { "src": "/images/demo/couples-room.webp", "alt": "Gabinet z trzema fotelami do spotkań par", "placeholder": "Gabinet dla par" },
+      { "src": "/images/demo/online-desk.webp", "alt": "Laptop i kubek na biurku do sesji online", "placeholder": "Biurko do sesji online" }
+    ]
+  },
+  "prices": {
+    "title": "Ile to kosztuje",
+    "description": "Płacisz po każdej sesji, gotówką, kartą lub przelewem. Odwołanie wizyty do 24 godzin przed terminem jest bezpłatne.",
+    "rows": [
+      { "name": "Konsultacja", "detail": "pierwsze spotkanie, 1 do 3 sesji", "duration": "50 min", "price": "220 zł" },
+      { "name": "Sesja indywidualna", "detail": "w gabinecie", "duration": "50 min", "price": "220 zł" },
+      { "name": "Sesja par", "detail": "w gabinecie dla par", "duration": "75 min", "price": "280 zł" },
+      { "name": "Sesja online", "detail": "indywidualna lub dla nastolatka", "duration": "50 min", "price": "220 zł" }
+    ]
+  },
+  "faq": {
+    "title": "Pytania przed pierwszą wizytą",
+    "items": [
+      { "question": "Czy mój problem jest wystarczająco poważny?", "answer": "Jeśli coś przeszkadza Ci w codziennym życiu albo długo nie daje spokoju, to wystarczający powód, żeby porozmawiać. Na konsultacji wspólnie ocenimy, czy terapia jest dla Ciebie dobrym krokiem." },
+      { "question": "Czy potrzebuję skierowania?", "answer": "Nie. Na psychoterapię w prywatnym gabinecie nie potrzebujesz skierowania. Wystarczy, że umówisz termin telefonicznie lub mailem." },
+      { "question": "Jak długo trwa terapia?", "answer": "To zależy od tego, z czym przychodzisz. Czasem wystarczy kilka spotkań, czasem praca trwa kilka miesięcy lub dłużej. Wracamy do tego pytania w trakcie terapii." },
+      { "question": "Czy to, co powiem, zostanie między nami?", "answer": "Tak. Obowiązuje nas tajemnica zawodowa. Wyjątki są wąskie i dotyczą sytuacji zagrożenia życia, o czym mówimy otwarcie na pierwszym spotkaniu." },
+      { "question": "Czy nastolatek może przyjść sam?", "answer": "Osoba niepełnoletnia przychodzi na pierwszą konsultację z rodzicem lub opiekunem. Dalsze spotkania odbywają się zwykle w cztery oczy, a rodzice mają osobne konsultacje." }
+    ]
+  },
+  "contact": {
+    "title": "Gdzie nas znajdziesz",
+    "description": "Gabinet mieści się na pierwszym piętrze kamienicy przy Starym Mieście. W środku jest cicho, a poczekalnia jest oddzielona od gabinetów.",
+    "image": { "src": "/images/demo/window-leaves.webp", "alt": "Okno gabinetu z liśćmi lipy", "placeholder": "Okno z liśćmi lipy" },
+    "addressLabel": "Adres",
+    "hoursLabel": "Godziny",
+    "phoneLabel": "Telefon",
+    "directions": [
+      { "label": "Tramwajem", "text": "Przystanek Plac Rapackiego, 5 minut pieszo." },
+      { "label": "Samochodem", "text": "Parking strefy płatnej przy Wałach gen. Sikorskiego." },
+      { "label": "Wejście", "text": "Brama od ulicy Szerokiej, domofon „Tilia”, pierwsze piętro." }
+    ],
+    "cta": { "label": "Umów konsultację", "href": "/contact/" }
+  }
+}

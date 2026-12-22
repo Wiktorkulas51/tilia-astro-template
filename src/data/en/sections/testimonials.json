@@ -1,0 +1,24 @@
+{
+  "title": "How we work",
+  "rating": {
+    "score": "50 min",
+    "label": "one individual session"
+  },
+  "items": [
+    {
+      "quote": "We listen without judgement. You decide what you want to talk about and how much you want to say.",
+      "author": "Tilia",
+      "role": "Attention"
+    },
+    {
+      "quote": "We agree on the pace and frequency of meetings together and come back to them whenever you need.",
+      "author": "Tilia",
+      "role": "Your pace"
+    },
+    {
+      "quote": "Every therapist works under regular supervision and follows the code of ethics of their association.",
+      "author": "Tilia",
+      "role": "Supervision"
+    }
+  ]
+}
